@@ -1,0 +1,790 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Detail Cleaning Services | Houston House Cleaning &amp; Maid Services Since 2009</title>
+<meta name="description" content="Detail Cleaning Services — the highest rated, most reviewed house cleaning service in Houston. Veteran owned, trusted since 2009. Fixed pricing, 4.9★ from 1,559 reviews. Call (832) 483-5721.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#0d2a33;
+    --ink-soft:#3f5d66;
+    --teal:#0e7c86;
+    --teal-dark:#0a5c64;
+    --mint:#e7f5f4;
+    --mint-2:#f3faf9;
+    --gold:#f5a524;
+    --white:#ffffff;
+    --line:rgba(13,42,51,.12);
+    --shadow:0 18px 44px -22px rgba(13,42,51,.42);
+    --radius:18px;
+    --max:1160px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:'Inter',system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--white);
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;display:block}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 22px}
+  h1,h2,h3{font-family:'Fraunces',Georgia,serif;line-height:1.12;letter-spacing:-.02em}
+
+  /* ---------- Top bar ---------- */
+  .topbar{
+    background:var(--ink);color:#cfe3e6;font-size:13.5px;
+    padding:9px 0;
+  }
+  .topbar .wrap{display:flex;flex-wrap:wrap;gap:8px 22px;justify-content:center;align-items:center}
+  .topbar a{color:#cfe3e6}
+  .topbar a:hover{color:#fff}
+  .topbar .sep{opacity:.35}
+
+  /* ---------- Header ---------- */
+  header{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,.92);
+    backdrop-filter:blur(12px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:14px 0}
+  .brand{display:flex;align-items:center;gap:11px;font-weight:700}
+  .logo{
+    width:42px;height:42px;border-radius:12px;flex:none;
+    background:linear-gradient(140deg,var(--teal),#12a3a3);
+    display:grid;place-items:center;color:#fff;font-size:20px;
+    box-shadow:0 8px 18px -8px rgba(14,124,134,.8);
+  }
+  .brand b{font-family:'Fraunces',serif;font-size:19px;display:block;line-height:1.1}
+  .brand span{font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-soft);font-weight:600}
+  .menu{display:flex;gap:26px;align-items:center;font-size:15px;font-weight:500}
+  .menu a{color:var(--ink-soft);transition:color .2s}
+  .menu a:hover{color:var(--teal)}
+  .btn{
+    display:inline-flex;align-items:center;gap:9px;justify-content:center;
+    padding:13px 24px;border-radius:999px;font-weight:600;font-size:15px;
+    border:1.5px solid transparent;cursor:pointer;transition:.2s;white-space:nowrap;
+  }
+  .btn-primary{background:var(--teal);color:#fff;box-shadow:0 12px 26px -14px rgba(14,124,134,.95)}
+  .btn-primary:hover{background:var(--teal-dark);transform:translateY(-2px)}
+  .btn-ghost{border-color:var(--line);color:var(--ink);background:#fff}
+  .btn-ghost:hover{border-color:var(--teal);color:var(--teal)}
+  .btn-lg{padding:16px 32px;font-size:16.5px}
+  .burger{display:none;background:none;border:0;cursor:pointer;padding:8px}
+  .burger span{display:block;width:24px;height:2.5px;background:var(--ink);margin:5px 0;border-radius:2px;transition:.25s}
+
+  /* ---------- Hero ---------- */
+  .hero{
+    background:
+      radial-gradient(1100px 520px at 82% -10%,#bfe9e6 0%,transparent 60%),
+      linear-gradient(180deg,var(--mint-2),#fff 78%);
+    padding:70px 0 64px;
+    position:relative;overflow:hidden;
+  }
+  .hero .grid{display:grid;grid-template-columns:1.08fr .92fr;gap:52px;align-items:center}
+  .pill{
+    display:inline-flex;align-items:center;gap:9px;background:#fff;
+    border:1px solid var(--line);border-radius:999px;padding:7px 15px;
+    font-size:13.5px;font-weight:600;color:var(--teal-dark);box-shadow:var(--shadow);
+  }
+  .hero h1{font-size:clamp(2.4rem,5vw,4rem);margin:20px 0 18px}
+  .hero h1 em{font-style:normal;color:var(--teal);position:relative}
+  .hero p.lead{font-size:18px;color:var(--ink-soft);max-width:34em}
+  .cta-row{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}
+  .trust{display:flex;flex-wrap:wrap;gap:26px;margin-top:34px;padding-top:26px;border-top:1px solid var(--line)}
+  .trust div b{font-family:'Fraunces',serif;font-size:26px;display:block;line-height:1}
+  .trust div span{font-size:13px;color:var(--ink-soft)}
+  .stars{color:var(--gold);letter-spacing:2px}
+
+  .hero-card{
+    background:#fff;border-radius:26px;padding:30px;box-shadow:var(--shadow);
+    border:1px solid var(--line);position:relative;
+  }
+  .hero-card h3{font-size:21px;margin-bottom:4px}
+  .hero-card .sub{font-size:14px;color:var(--ink-soft);margin-bottom:20px}
+  .checklist{list-style:none;display:grid;gap:12px}
+  .checklist li{display:flex;gap:11px;align-items:flex-start;font-size:15px}
+  .tick{
+    flex:none;width:22px;height:22px;border-radius:50%;background:var(--mint);
+    color:var(--teal);display:grid;place-items:center;font-size:12px;font-weight:700;margin-top:1px;
+  }
+  .hero-card .foot{margin-top:22px;padding-top:18px;border-top:1px dashed var(--line);font-size:14px;color:var(--ink-soft)}
+  .badge-guarantee{
+    position:absolute;top:-16px;right:22px;background:var(--gold);color:#3b2600;
+    font-size:12.5px;font-weight:700;padding:8px 15px;border-radius:999px;
+    box-shadow:0 10px 22px -12px rgba(245,165,36,.9);
+  }
+
+  /* ---------- Marquee / logos ---------- */
+  .strip{background:var(--ink);color:#b9d3d7;padding:16px 0;font-size:13.5px;overflow:hidden}
+  .strip .wrap{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 34px;align-items:center}
+  .strip b{color:#fff}
+
+  /* ---------- Sections ---------- */
+  section{padding:82px 0}
+  .head{text-align:center;max-width:660px;margin:0 auto 48px}
+  .eyebrow{
+    display:inline-block;font-size:12.5px;font-weight:700;letter-spacing:.16em;
+    text-transform:uppercase;color:var(--teal);background:var(--mint);
+    padding:6px 14px;border-radius:999px;margin-bottom:16px;
+  }
+  .head h2{font-size:clamp(1.9rem,3.6vw,2.7rem)}
+  .head p{margin-top:14px;color:var(--ink-soft);font-size:17px}
+
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(268px,1fr));gap:24px}
+  .card{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:28px;transition:.25s;position:relative;overflow:hidden;
+  }
+  .card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:transparent}
+  .card .ico{
+    width:52px;height:52px;border-radius:15px;background:var(--mint);
+    display:grid;place-items:center;font-size:24px;margin-bottom:18px;
+  }
+  .card h3{font-size:19.5px;margin-bottom:9px}
+  .card p{font-size:15px;color:var(--ink-soft)}
+  .card ul{list-style:none;margin-top:14px;display:grid;gap:7px;font-size:14.5px;color:var(--ink-soft)}
+  .card ul li::before{content:"✓";color:var(--teal);font-weight:700;margin-right:9px}
+  .card.feature{background:linear-gradient(160deg,var(--teal),#0b6a72);color:#fff;border:0}
+  .card.feature p,.card.feature ul{color:rgba(255,255,255,.88)}
+  .card.feature .ico{background:rgba(255,255,255,.18)}
+  .card.feature ul li::before{color:#8ff0ea}
+
+  /* ---------- Why us ---------- */
+  .why{background:var(--mint-2)}
+  .why .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:26px}
+  .stat{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:26px;text-align:center;
+  }
+  .stat b{font-family:'Fraunces',serif;font-size:40px;color:var(--teal);display:block;line-height:1}
+  .stat span{font-size:14px;color:var(--ink-soft);display:block;margin-top:8px}
+
+  /* ---------- Checklist ---------- */
+  .lists{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px}
+  .list-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:28px}
+  .list-card h3{font-size:20px;margin-bottom:6px}
+  .list-card .tag{font-size:13px;color:var(--teal);font-weight:600;margin-bottom:16px;display:block}
+  .list-card ul{list-style:none;display:grid;gap:10px;font-size:15px;color:var(--ink-soft)}
+  .list-card li{display:flex;gap:10px}
+  .list-card li::before{content:"✓";color:var(--teal);font-weight:700}
+
+  /* ---------- Reviews ---------- */
+  .reviews{background:var(--ink);color:#e7f2f3}
+  .reviews .head h2{color:#fff}
+  .reviews .head p{color:#a9c6ca}
+  .rev-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px}
+  .rev{
+    background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);
+    border-radius:var(--radius);padding:26px;display:flex;flex-direction:column;gap:14px;
+  }
+  .rev p{font-size:15.5px;color:#d3e6e8;line-height:1.65}
+  .rev .who{display:flex;align-items:center;gap:12px;margin-top:auto}
+  .av{
+    width:42px;height:42px;border-radius:50%;background:linear-gradient(140deg,var(--teal),#3fd0c9);
+    display:grid;place-items:center;color:#fff;font-weight:700;font-size:15px;flex:none;
+  }
+  .who b{display:block;font-size:15px;color:#fff}
+  .who span{font-size:13px;color:#93b4b9}
+  .rev-score{
+    text-align:center;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);
+    border-radius:var(--radius);padding:30px 24px;
+  }
+  .rev-score .big{font-family:'Fraunces',serif;font-size:64px;line-height:1;color:#fff}
+  .rev-score .stars{font-size:22px;margin:10px 0 6px}
+  .rev-score span{font-size:14px;color:#a9c6ca}
+
+  /* ---------- Areas ---------- */
+  .areas-list{display:flex;flex-wrap:wrap;gap:11px;justify-content:center;max-width:840px;margin:0 auto}
+  .chip{
+    background:#fff;border:1px solid var(--line);border-radius:999px;
+    padding:9px 18px;font-size:14.5px;font-weight:500;color:var(--ink-soft);transition:.2s;
+  }
+  .chip:hover{border-color:var(--teal);color:var(--teal);transform:translateY(-2px)}
+
+  /* ---------- Quote form ---------- */
+  .quote{background:linear-gradient(180deg,var(--mint-2),#fff)}
+  .quote .grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:48px;align-items:start}
+  .quote h2{font-size:clamp(1.9rem,3.6vw,2.6rem)}
+  .quote .lead{margin-top:16px;color:var(--ink-soft);font-size:17px}
+  .contact-list{list-style:none;margin-top:28px;display:grid;gap:16px}
+  .contact-list li{display:flex;gap:14px;align-items:flex-start}
+  .ci{
+    width:44px;height:44px;border-radius:13px;background:#fff;border:1px solid var(--line);
+    display:grid;place-items:center;font-size:19px;flex:none;
+  }
+  .contact-list b{display:block;font-size:15.5px}
+  .contact-list span{font-size:14.5px;color:var(--ink-soft)}
+  .contact-list a:hover{color:var(--teal)}
+  form{
+    background:#fff;border:1px solid var(--line);border-radius:24px;
+    padding:32px;box-shadow:var(--shadow);
+  }
+  form h3{font-size:22px;margin-bottom:6px}
+  form .sub{font-size:14.5px;color:var(--ink-soft);margin-bottom:22px}
+  .field{margin-bottom:16px}
+  .row2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  label{display:block;font-size:13.5px;font-weight:600;margin-bottom:7px}
+  input,select,textarea{
+    width:100%;padding:13px 15px;border:1.5px solid var(--line);border-radius:12px;
+    font-family:inherit;font-size:15px;color:var(--ink);background:#fbfdfd;transition:.2s;
+  }
+  input:focus,select:focus,textarea:focus{outline:0;border-color:var(--teal);background:#fff;box-shadow:0 0 0 4px rgba(14,124,134,.12)}
+  textarea{resize:vertical;min-height:96px}
+  form .btn{width:100%;margin-top:6px}
+  .form-note{font-size:12.5px;color:var(--ink-soft);text-align:center;margin-top:14px}
+  .success{
+    display:none;background:var(--mint);border:1px solid #bfe4e1;border-radius:14px;
+    padding:16px;font-size:15px;color:var(--teal-dark);text-align:center;margin-bottom:18px;
+  }
+  .success.show{display:block}
+
+  /* ---------- Hours ---------- */
+  .hours{display:grid;gap:9px;font-size:15px}
+  .hours div{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px dashed var(--line)}
+  .hours div:last-child{border:0}
+  .hours .today{background:var(--mint);margin:0 -12px;padding:9px 12px;border-radius:9px;border-bottom:0;font-weight:600;color:var(--teal-dark)}
+
+  /* ---------- Footer ---------- */
+  footer{background:var(--ink);color:#a9c6ca;padding:60px 0 26px;font-size:14.5px}
+  .f-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.2fr;gap:36px}
+  footer h4{color:#fff;font-size:15px;margin-bottom:16px;font-family:'Inter',sans-serif;font-weight:700}
+  footer ul{list-style:none;display:grid;gap:10px}
+  footer a:hover{color:#fff}
+  .f-brand b{font-family:'Fraunces',serif;color:#fff;font-size:20px;display:block;margin-bottom:10px}
+  .f-brand p{line-height:1.7}
+  .f-bottom{
+    margin-top:44px;padding-top:22px;border-top:1px solid rgba(255,255,255,.12);
+    display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;font-size:13px;color:#7fa0a6;
+  }
+  .socials{display:flex;gap:10px}
+  .socials a{
+    width:36px;height:36px;border-radius:10px;background:rgba(255,255,255,.08);
+    display:grid;place-items:center;transition:.2s;
+  }
+  .socials a:hover{background:var(--teal);color:#fff}
+
+  /* ---------- Sticky call ---------- */
+  .sticky-call{
+    position:fixed;right:20px;bottom:20px;z-index:60;display:none;
+    background:var(--teal);color:#fff;padding:15px 24px;border-radius:999px;
+    font-weight:600;box-shadow:0 16px 34px -14px rgba(14,124,134,.95);gap:9px;align-items:center;
+  }
+  .sticky-call:hover{background:var(--teal-dark)}
+
+  /* ---------- Reveal ---------- */
+  .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+  .reveal.in{opacity:1;transform:none}
+
+  /* ---------- Responsive ---------- */
+  @media(max-width:960px){
+    .hero .grid,.quote .grid{grid-template-columns:1fr;gap:38px}
+    .f-grid{grid-template-columns:1fr 1fr}
+  }
+  @media(max-width:820px){
+    .menu{
+      position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;
+      gap:0;padding:0 22px;max-height:0;overflow:hidden;border-bottom:1px solid transparent;
+      transition:max-height .3s ease,padding .3s ease;
+    }
+    .menu.open{max-height:340px;padding:12px 22px 20px;border-bottom-color:var(--line);box-shadow:var(--shadow)}
+    .menu a{padding:13px 0;width:100%;border-bottom:1px solid var(--line)}
+    .menu .btn{margin-top:14px;width:100%}
+    .burger{display:block}
+    .nav{position:relative}
+    .sticky-call{display:inline-flex}
+    section{padding:60px 0}
+    .hero{padding:48px 0}
+  }
+  @media(max-width:560px){
+    .f-grid{grid-template-columns:1fr}
+    .row2{grid-template-columns:1fr}
+    .trust{gap:18px}
+    form{padding:24px}
+    .topbar{font-size:12.5px}
+  }
+</style>
+</head>
+<body>
+
+<!-- Top bar -->
+<div class="topbar">
+  <div class="wrap">
+    <span>📍 9427 Clay Rd, Houston, TX 77080</span>
+    <span class="sep">•</span>
+    <a href="tel:+18324835721">📞 Houston: (832) 483-5721</a>
+    <span class="sep">•</span>
+    <a href="tel:+18323776439">Katy: (832) 377-6439</a>
+    <span class="sep">•</span>
+    <span>🕘 Mon–Fri 8am–8pm</span>
+  </div>
+</div>
+
+<!-- Header -->
+<header>
+  <div class="wrap nav">
+    <a href="#top" class="brand">
+      <div class="logo">✦</div>
+      <div>
+        <b>Detail Cleaning Services</b>
+        <span>Houston · Since 2009</span>
+      </div>
+    </a>
+    <nav class="menu" id="menu">
+      <a href="#services">Services</a>
+      <a href="#why">Why Us</a>
+      <a href="#checklist">Checklist</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#areas">Areas</a>
+      <a href="#quote" class="btn btn-primary">Get a Free Quote</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<!-- Hero -->
+<div class="hero" id="top">
+  <div class="wrap grid">
+    <div>
+      <span class="pill">⭐ 4.9★ · 1,559 Google reviews · Veteran Owned</span>
+      <h1>A clean home.<br>A company that <em>keeps its word.</em></h1>
+      <p class="lead">Houston's highest-rated, most-reviewed house cleaning service. Trusted since 2009 — background-checked technicians, fixed pricing, and a satisfaction guarantee on every visit.</p>
+      <div class="cta-row">
+        <a href="#quote" class="btn btn-primary btn-lg">Get My Cleaning Quote →</a>
+        <a href="tel:+18324835721" class="btn btn-ghost btn-lg">📞 (832) 483-5721</a>
+      </div>
+      <div class="trust">
+        <div><b>4.9★</b><span class="stars">★★★★★</span><span> Google Rating</span></div>
+        <div><b>1,559+</b><span>Verified Reviews</span></div>
+        <div><b>2009</b><span>Trusted Since</span></div>
+        <div><b>100%</b><span>Happiness Guarantee</span></div>
+      </div>
+    </div>
+
+    <div class="hero-card">
+      <div class="badge-guarantee">Zero-Cancellation Guarantee</div>
+      <h3>What's included in every clean</h3>
+      <div class="sub">Fixed prices — we never charge more for taking longer.</div>
+      <ul class="checklist">
+        <li><span class="tick">✓</span> Kitchen: sanitized sinks, countertops, appliance exteriors &amp; floors</li>
+        <li><span class="tick">✓</span> Bathrooms: disinfected tubs, showers, toilets, mirrors polished</li>
+        <li><span class="tick">✓</span> All rooms: dusting, beds made, carpets vacuumed, floors mopped</li>
+        <li><span class="tick">✓</span> Details: baseboards, ceiling fans, blinds &amp; door frames</li>
+        <li><span class="tick">✓</span> Eco-friendly, plant-based products available on request</li>
+      </ul>
+      <div class="foot">✓ Zero-Cancellation &nbsp;✓ 100% Happiness &nbsp;✓ No Long-Term Contracts</div>
+    </div>
+  </div>
+</div>
+
+<!-- Strip -->
+<div class="strip">
+  <div class="wrap">
+    <span><b>Veteran Owned</b> &amp; Ready to Serve</span>
+    <span><b>Licensed · Bonded · Insured</b></span>
+    <span><b>Background-Checked</b> Technicians</span>
+    <span><b>Pet-Friendly</b> Supplies</span>
+    <span><b>Fixed Pricing</b> — No Hourly Surprises</span>
+  </div>
+</div>
+
+<!-- Services -->
+<section id="services">
+  <div class="wrap">
+    <div class="head reveal">
+      <span class="eyebrow">Our Services</span>
+      <h2>Cleaning services built around your life</h2>
+      <p>One-time deep cleans, recurring visits, or a full move-out reset — every job is priced upfront so there are never surprises on the invoice.</p>
+    </div>
+    <div class="cards">
+      <div class="card reveal">
+        <div class="ico">🏠</div>
+        <h3>Recurring House Cleaning</h3>
+        <p>Weekly, bi-weekly, monthly or seasonal visits that keep your home consistently fresh — and save you money.</p>
+        <ul><li>Weekly / Bi-weekly / Monthly</li><li>Same trusted team each visit</li><li>Save more with recurring plans</li></ul>
+      </div>
+      <div class="card reveal">
+        <div class="ico">✨</div>
+        <h3>Deep Cleaning</h3>
+        <p>A top-to-bottom reset targeting baseboards, trim, ceiling fans, vents and every hard-to-reach detail.</p>
+        <ul><li>Baseboards &amp; trim</li><li>Ceiling fans &amp; vent covers</li><li>Interior appliances &amp; windows</li></ul>
+      </div>
+      <div class="card reveal">
+        <div class="ico">📦</div>
+        <h3>Move In / Move Out</h3>
+        <p>Get your deposit back or start fresh in a spotless home. Ideal for renters, buyers and property managers.</p>
+        <ul><li>Pre-move-out cleaning</li><li>Post-move-in cleaning</li><li>Rental property turnovers</li></ul>
+      </div>
+      <div class="card reveal">
+        <div class="ico">🛡️</div>
+        <h3>High-Touch Sanitize</h3>
+        <p>A peace-of-mind service targeting the surfaces your family touches most, every single day.</p>
+        <ul><li>Light switches &amp; doorknobs</li><li>Remotes &amp; handles</li><li>Counters &amp; high-traffic areas</li></ul>
+      </div>
+      <div class="card reveal">
+        <div class="ico">🧴</div>
+        <h3>Pantry &amp; Fridge Clean</h3>
+        <p>Optional add-ons to deepen your clean — appliances, interior windows, dishwashing and more.</p>
+        <ul><li>Inside refrigerator &amp; oven</li><li>Interior windows</li><li>Pantry organize &amp; clean</li></ul>
+      </div>
+      <div class="card feature reveal">
+        <div class="ico">💚</div>
+        <h3>Green &amp; Eco-Friendly</h3>
+        <p>Plant-based, non-toxic product upgrades available — tough on grime, gentle on kids and pets.</p>
+        <ul><li>Non-toxic formulas</li><li>Safe for children &amp; pets</li><li>Fragrance-free options</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Why us -->
+<section class="why" id="why">
+  <div class="wrap">
+    <div class="head reveal">
+      <span class="eyebrow">Why Detail Cleaning</span>
+      <h2>The details are the difference</h2>
+      <p>Since 2009, our family has treated every home like our own. Here's what 1,559 reviewers keep talking about.</p>
+    </div>
+    <div class="grid">
+      <div class="stat reveal"><b>Zero</b><span>Cancellation Guarantee — if we cancel, your next cleaning is free</span></div>
+      <div class="stat reveal"><b>48hr</b><span>Happiness Guarantee — not happy? We come back within 48 hours, free</span></div>
+      <div class="stat reveal"><b>Fixed</b><span>Pricing — we don't charge a penny more if the job takes longer</span></div>
+      <div class="stat reveal"><b>301</b><span>Neighborhoods where we're a Nextdoor "Neighborhood Favorite"</span></div>
+    </div>
+
+    <div class="cards" style="margin-top:26px">
+      <div class="card reveal">
+        <div class="ico">🤝</div>
+        <h3>Trustworthy Teams</h3>
+        <p>Every technician is background-checked, reference-verified, licensed, bonded and insured — and trained to treat your home with respect.</p>
+      </div>
+      <div class="card reveal">
+        <div class="ico">🏆</div>
+        <h3>Houston's Most Reviewed</h3>
+        <p>The highest-rated house cleaning company on Angi, with outstanding reviews across Google, Yelp and Nextdoor.</p>
+      </div>
+      <div class="card reveal">
+        <div class="ico">🕐</div>
+        <h3>On-Time, Every Time</h3>
+        <p>Punctual, friendly crews who take pride in their work — and a guarantee that backs it up if we're ever wrong.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Checklist -->
+<section id="checklist">
+  <div class="wrap">
+    <div class="head reveal">
+      <span class="eyebrow">The Checklist</span>
+      <h2>Exactly what we clean</h2>
+      <p>No guessing, no shortcuts. Here's the standard we hold on every visit.</p>
+    </div>
+    <div class="lists">
+      <div class="list-card reveal">
+        <h3>All Rooms</h3>
+        <span class="tag">Every visit</span>
+        <ul>
+          <li>Dust window sills, wall hangings, furniture &amp; lamps</li>
+          <li>Clean TV screens &amp; remove cobwebs</li>
+          <li>Make beds &amp; change linens</li>
+          <li>Dust ceiling fans with 12-ft duster</li>
+          <li>Vacuum carpets &amp; mop hard floors</li>
+          <li>Dust blinds, baseboards &amp; door frames</li>
+          <li>Empty wastebaskets &amp; fluff sofa cushions</li>
+        </ul>
+      </div>
+      <div class="list-card reveal">
+        <h3>Bathrooms</h3>
+        <span class="tag">Cleaned &amp; disinfected</span>
+        <ul>
+          <li>Tubs and showers scrubbed &amp; disinfected</li>
+          <li>Toilets inside, out, base and behind</li>
+          <li>Sinks, counters and backsplash</li>
+          <li>Mirrors cleaned, chrome polished</li>
+          <li>Floors swept, vacuumed and mopped</li>
+          <li>Cabinet fronts hand-wiped</li>
+          <li>Door cleaned from both sides</li>
+        </ul>
+      </div>
+      <div class="list-card reveal">
+        <h3>Kitchen</h3>
+        <span class="tag">Sanitized &amp; polished</span>
+        <ul>
+          <li>Sinks cleaned and sanitized</li>
+          <li>Countertops and backsplash wiped</li>
+          <li>Appliance exteriors — oven, dishwasher, fridge</li>
+          <li>Stainless steel appliances polished</li>
+          <li>Microwave cleaned inside and out</li>
+          <li>Cabinet fronts hand-wiped</li>
+          <li>Floors swept and mopped</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Reviews -->
+<section class="reviews" id="reviews">
+  <div class="wrap">
+    <div class="head reveal">
+      <span class="eyebrow">Reviews</span>
+      <h2>Houston keeps saying it best</h2>
+      <p>Real words from real customers on Google, Yelp and BestProsInTown.</p>
+    </div>
+    <div class="rev-grid">
+      <div class="rev-score reveal">
+        <div class="big">4.9</div>
+        <div class="stars">★★★★★</div>
+        <span>out of 5 · 1,559 Google reviews</span>
+        <div style="margin-top:18px;font-size:14px;color:#a9c6ca">96% gave 5 stars</div>
+      </div>
+      <div class="rev reveal">
+        <div class="stars">★★★★★</div>
+        <p>"The house looked and felt amazing. What impressed me most were all the little details. It wasn't just that everything was clean — it was the care they took throughout the house. The toilet paper art, the dusted plants, the towels hung elegantly, the couch pillows done just so… the little details were the highlight for me."</p>
+        <div class="who"><div class="av">S</div><div><b>Verified Google Review</b><span>Busy working mom · Oct 2026</span></div></div>
+      </div>
+      <div class="rev reveal">
+        <div class="stars">★★★★★</div>
+        <p>"We loved having Norma take care of our home today! She did such a great job and was so thorough and detailed. You can really tell she takes pride in her work. She treated our home like it was her own — we truly appreciate the care she put into everything."</p>
+        <div class="who"><div class="av">M</div><div><b>Verified Google Review</b><span>Recurring client · Oct 2026</span></div></div>
+      </div>
+      <div class="rev reveal">
+        <div class="stars">★★★★★</div>
+        <p>"After realizing how much free time we were spending on weekends cleaning, we decided to give Detail Cleaning Services a go — and they did not disappoint! Everything was left neat, shiny, organized and dust-free. We're so grateful to have down time again."</p>
+        <div class="who"><div class="av">A</div><div><b>Verified Google Review</b><span>Deep clean client · Jul 2026</span></div></div>
+      </div>
+      <div class="rev reveal">
+        <div class="stars">★★★★★</div>
+        <p>"This was the first time our home has been deep cleaned, so I was nervous about inviting a service in. I was immediately greeted with smiles and reassured that if I wasn't happy with anything, they'd fix it. I'd recommend this service to anyone — it is worth it."</p>
+        <div class="who"><div class="av">R</div><div><b>Verified Google Review</b><span>First-time deep clean · Oct 2026</span></div></div>
+      </div>
+      <div class="rev reveal">
+        <div class="stars">★★★★★</div>
+        <p>"I have had a great experience — professional and efficient. I added the pantry organize and clean and they did a great job. The house was left clean and organized. I definitely recommend Detail Cleaning Service."</p>
+        <div class="who"><div class="av">Z</div><div><b>Verified Google Review</b><span>Add-on service · Oct 2026</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Areas -->
+<section id="areas">
+  <div class="wrap">
+    <div class="head reveal">
+      <span class="eyebrow">Service Areas</span>
+      <h2>Proudly serving Houston &amp; nearby communities</h2>
+      <p>Not sure if we cover your neighborhood? Give us a call — we probably do.</p>
+    </div>
+    <div class="areas-list reveal">
+      <span class="chip">Houston</span>
+      <span class="chip">Bellaire</span>
+      <span class="chip">Cypress</span>
+      <span class="chip">Fulshear</span>
+      <span class="chip">Jersey Village</span>
+      <span class="chip">Katy</span>
+      <span class="chip">Memorial</span>
+      <span class="chip">Missouri City</span>
+      <span class="chip">Pearland</span>
+      <span class="chip">Richmond</span>
+      <span class="chip">Sugar Land</span>
+      <span class="chip">Tomball</span>
+      <span class="chip">The Woodlands</span>
+      <span class="chip">Humble</span>
+      <span class="chip">Fresno</span>
+      <span class="chip">Rosenberg</span>
+      <span class="chip">Rosharon</span>
+    </div>
+  </div>
+</section>
+
+<!-- Quote -->
+<section class="quote" id="quote">
+  <div class="wrap grid">
+    <div class="reveal">
+      <span class="eyebrow">Free Quote</span>
+      <h2>You're one step away from a cleaner, happier home</h2>
+      <p class="lead">Tell us a little about your home and we'll get back to you with a fixed-price quote. Prefer to talk now? Call or text our office — we're happy to help.</p>
+      <ul class="contact-list">
+        <li>
+          <div class="ci">📞</div>
+          <div><b>Call or Text</b><span><a href="tel:+18324835721">Houston: (832) 483-5721</a> · <a href="tel:+18323776439">Katy: (832) 377-6439</a></span></div>
+        </li>
+        <li>
+          <div class="ci">📍</div>
+          <div><b>Houston Office</b><span>9427 Clay Rd, Houston, TX 77080</span></div>
+        </li>
+        <li>
+          <div class="ci">📍</div>
+          <div><b>Katy Office</b><span>1526 Katy Gap Rd, Unit 404, Katy, TX 77494</span></div>
+        </li>
+        <li>
+          <div class="ci">✉️</div>
+          <div><b>Email</b><span><a href="mailto:service@detailcleanings.com">service@detailcleanings.com</a></span></div>
+        </li>
+        <li>
+          <div class="ci">🕘</div>
+          <div>
+            <b>Office Hours</b>
+            <div class="hours" id="hours" style="margin-top:10px">
+              <div data-day="1"><span>Monday</span><span>8 AM – 8 PM</span></div>
+              <div data-day="2"><span>Tuesday</span><span>8 AM – 8 PM</span></div>
+              <div data-day="3"><span>Wednesday</span><span>8 AM – 8 PM</span></div>
+              <div data-day="4"><span>Thursday</span><span>8 AM – 8 PM</span></div>
+              <div data-day="5"><span>Friday</span><span>8 AM – 8 PM</span></div>
+              <div data-day="6"><span>Saturday</span><span>10 AM – 3 PM</span></div>
+              <div data-day="0"><span>Sunday</span><span>12 PM – 6 PM</span></div>
+            </div>
+          </div>
+        </li>
+      </ul>
+    </div>
+
+    <form id="quoteForm" class="reveal" novalidate>
+      <h3>Request Your Free Quote</h3>
+      <div class="sub">Fixed pricing · No obligation · No long-term contracts</div>
+      <div class="success" id="success">✅ Thanks! Your request has been received — we'll contact you shortly. For immediate service, call (832) 483-5721.</div>
+      <div class="row2">
+        <div class="field">
+          <label for="name">Full Name *</label>
+          <input id="name" name="name" type="text" placeholder="Jane Doe" required>
+        </div>
+        <div class="field">
+          <label for="phone">Phone *</label>
+          <input id="phone" name="phone" type="tel" placeholder="(832) 000-0000" required>
+        </div>
+      </div>
+      <div class="field">
+        <label for="email">Email *</label>
+        <input id="email" name="email" type="email" placeholder="you@email.com" required>
+      </div>
+      <div class="row2">
+        <div class="field">
+          <label for="zip">Zip Code</label>
+          <input id="zip" name="zip" type="text" inputmode="numeric" placeholder="77080">
+        </div>
+        <div class="field">
+          <label for="service">Service Needed</label>
+          <select id="service" name="service">
+            <option>Recurring House Cleaning</option>
+            <option>Deep Cleaning</option>
+            <option>Move-In / Move-Out Cleaning</option>
+            <option>High-Touch Sanitize</option>
+            <option>One-Time Cleaning</option>
+            <option>Other / Not sure</option>
+          </select>
+        </div>
+      </div>
+      <div class="field">
+        <label for="freq">Frequency</label>
+        <select id="freq" name="freq">
+          <option>One-time</option>
+          <option>Weekly</option>
+          <option>Bi-weekly</option>
+          <option>Monthly</option>
+          <option>Seasonal</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="msg">Tell us about your home</label>
+        <textarea id="msg" name="msg" placeholder="Bedrooms, bathrooms, square footage, special requests…"></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary btn-lg">Get My Free Quote →</button>
+      <div class="form-note">By submitting you agree to be contacted about your cleaning request.</div>
+    </form>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="wrap">
+    <div class="f-grid">
+      <div class="f-brand">
+        <b>Detail Cleaning Services</b>
+        <p>Veteran owned &amp; ready to serve. Trusted since 2009 to deliver a spotless home without breaking the bank — Houston's highest-rated, most-reviewed cleaning service.</p>
+        <div class="socials" style="margin-top:18px">
+          <a href="https://facebook.com/detailcleaningsfb" aria-label="Facebook">f</a>
+          <a href="https://instagram.com/detailcleanings/" aria-label="Instagram">◎</a>
+          <a href="https://x.com/DETAILCLEANING_" aria-label="X">𝕏</a>
+          <a href="https://www.youtube.com/channel/UCxqe7PgMQWKSXHVmqqLkeZg" aria-label="YouTube">▶</a>
+        </div>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services">Recurring Cleaning</a></li>
+          <li><a href="#services">Deep Cleaning</a></li>
+          <li><a href="#services">Move In / Move Out</a></li>
+          <li><a href="#services">High-Touch Sanitize</a></li>
+          <li><a href="#services">Green Cleaning</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#why">Why Choose Us</a></li>
+          <li><a href="#checklist">Cleaning Checklist</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#areas">Service Areas</a></li>
+          <li><a href="#quote">Request a Quote</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+18324835721">Houston: (832) 483-5721</a></li>
+          <li><a href="tel:+18323776439">Katy: (832) 377-6439</a></li>
+          <li><a href="mailto:service@detailcleanings.com">service@detailcleanings.com</a></li>
+          <li>9427 Clay Rd, Houston, TX 77080</li>
+          <li>1526 Katy Gap Rd, Katy, TX 77494</li>
+        </ul>
+      </div>
+    </div>
+    <div class="f-bottom">
+      <span>© <span id="year">2026</span> Detail Cleaning Services · Detail Maid Services LLC. All rights reserved.</span>
+      <span>Home Cleaning · Houston, TX</span>
+    </div>
+  </div>
+</footer>
+
+<a href="tel:+18324835721" class="sticky-call">📞 Call (832) 483-5721</a>
+
+<script>
+  // Mobile menu
+  const burger = document.getElementById('burger');
+  const menu = document.getElementById('menu');
+  burger.addEventListener('click', () => menu.classList.toggle('open'));
+  menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => menu.classList.remove('open')));
+
+  // Reveal on scroll
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+  // Highlight today's hours
+  const today = new Date().getDay();
+  const row = document.querySelector('#hours [data-day="' + today + '"]');
+  if (row) row.classList.add('today');
+
+  // Form
+  document.getElementById('quoteForm').addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (!this.checkValidity()) { this.reportValidity(); return; }
+    document.getElementById('success').classList.add('show');
+    this.reset();
+    document.getElementById('success').scrollIntoView({ behavior: 'smooth', block: 'center' });
+  });
+
+  // Year
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
